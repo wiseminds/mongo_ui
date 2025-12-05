@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MongoDB Manager
 
-## Getting Started
+A desktop application for managing MongoDB databases, similar to MongoDB Compass. Built with Next.js, Tauri, and TypeScript.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- ✅ **Connection Management**: Store and manage multiple MongoDB connections with encrypted credentials (OS keychain)
+- ✅ **Database Explorer**: Browse databases and collections in a tree view
+- ✅ **Document Viewer**: View, filter, paginate, and manage documents
+- ✅ **User & Role Management**: Create, delete users and manage role assignments
+- ✅ **Index Management**: View and manage collection indexes
+- ✅ **Aggregation Pipeline**: Execute aggregation pipelines
+- 🚧 **Schema Analysis**: Coming soon
+- 🚧 **Import/Export**: Coming soon
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Prerequisites
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Node.js 18+ and npm
+- Rust 1.77.2+
+- MongoDB instance (local or remote)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Quick Start
 
-## Learn More
+\`\`\`bash
+# Install dependencies
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# Run in development mode
+npm run tauri:dev
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Build for production
+npm run tauri:build
+\`\`\`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- Next.js 14+, React, TypeScript, Tailwind CSS
+- Tauri 2.x (Rust desktop framework)
+- MongoDB Node.js Driver
+- OS Keychain integration for credential encryption
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Usage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Create a connection with your MongoDB details
+2. Browse databases and collections in the sidebar
+3. View and edit documents with pagination and filtering
+4. Manage users and roles in the Users & Roles tab
+
+## License
+
+MIT
